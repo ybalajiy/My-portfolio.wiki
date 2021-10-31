@@ -7,7 +7,7 @@ Email ID: ybalajiy@gmail.com
 To work with an organization offering a responsible, challenging and a continuous learning environment, where my knowledge and expertise can be applied for achieving organizational goals along with my personal goals
 
 **Professional Summary**
-•	SAP FICO consultant with around 7 years of industry experience including SAP experience in Implementation, roll out, Upgrade, Testing and Supporting of various components 
+•	SAP FICO consultant with around 7 years of industry experience including SAP expertise in Implementation, roll out, Upgrade, Testing and Supporting of various components
 •	Extensive experience in FI Sub modules: General Ledger (New GL), Accounts Receivables, Accounts Payables, Asset Accounting. 
 •	Extensive experience in CO sub modules: Cost Center Accounting (CCA), Internal Orders (IO), Product Costing (CO-PC), Profit Center Accounting (PCA) and Profitability Analysis (COPA). 
 •	Experience in New GL Segment Accounting, Leading & Non-Leading Ledger, & Document Splitting. 
